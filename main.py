@@ -7,3 +7,4 @@ print("x * 3")
 print("x * 4")
 print("x * 5")
 print("x * 6")
+y = 123
